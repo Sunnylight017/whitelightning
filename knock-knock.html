@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knock Knock · vicsin</title>
+<meta name="description" content="vicsin: independent theatre and film. Walden (remix) by KJ Sanchez, coming March 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">vicsin</a>
+<nav>
+<a href="lore.html">lore</a>
+<a href="projects.html">Projects</a>
+<a href="knock-knock.html" aria-current="page">Knock Knock</a>
+<a href="misc.html">misc</a>
+</nav>
+</header>
+<main>
+<div class="empty">
+<h1>Knock Knock</h1>
+<p>Unfortunately, the person responsible for this website is currently unavailable. Please, tell us your worst.</p>
+<form id="kk" class="kk" action="https://formsubmit.co/sunnylight017@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New message from vicsin">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+<label for="n">Name</label>
+<input id="n" name="name" type="text" required>
+<label for="e">Email</label>
+<input id="e" name="email" type="email" required>
+<label for="m">Message</label>
+<textarea id="m" name="message" rows="6" required></textarea>
+<button class="btn primary" type="submit">SEND</button>
+<p id="kk-status" role="status"></p>
+</form>
+</div>
+<script>
+var f=document.getElementById("kk"),s=document.getElementById("kk-status");
+f.addEventListener("submit",function(ev){
+ ev.preventDefault();
+ var b=f.querySelector("button");b.disabled=true;s.textContent="Sending...";
+ fetch("https://formsubmit.co/ajax/sunnylight017@gmail.com",{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)})
+ .then(function(r){if(!r.ok)throw 0;f.reset();s.textContent="Sent. We heard you.";})
+ .catch(function(){s.textContent="Something went wrong. Please email sunnylight017@gmail.com directly.";})
+ .then(function(){b.disabled=false;});
+});
+</script>
+</main>
+<footer>© 2026 vicsin</footer>
+</body>
+</html>
