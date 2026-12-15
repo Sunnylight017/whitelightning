@@ -19,3 +19,11 @@ main{flex:1}
 .empty p{margin-top:1rem;color:var(--fog)}
 footer{padding:1.5rem clamp(1.25rem,4vw,3rem);color:var(--fog);font-size:.85rem;border-top:1px solid #1b1d22}
 @media (max-width:600px){header{flex-direction:column;align-items:flex-start;gap:.75rem}.btn{flex:1 1 40%}}
+.script{max-width:34rem;margin:0 auto;padding:1rem 1.25rem 3rem;line-height:1.7}
+.script p{margin-bottom:1.1rem}
+.script .slug{color:var(--fog);margin-bottom:1.5rem}
+.script .cue{text-align:center;margin-bottom:.3rem;color:var(--fog)}
+.script .line{max-width:26rem;margin-left:auto;margin-right:auto}
+.script .cut{text-align:right;color:var(--fog);margin:1.5rem 0}
+.actions.more{padding:1.5rem 0 0}
+@media (max-width:600px){.script .line{max-width:none}}
